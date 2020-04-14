@@ -1,0 +1,90 @@
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.7 [64 bit]
+==================================================================
+= Server name      : Default MTA Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : ..Hub/LVA_MTA/mods/deathmatch/logs/server.log
+= Maximum players  : 32
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[20-04-15 02:25:54] File 'settings.xml' not present, creating new node.
+[20-04-15 02:25:54] Starting resources...
+[20-04-15 02:25:54] ERROR: Couldn't find resource admin. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource defaultstats. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource helpmanager. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource joinquit. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource mapcycler. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource mapmanager. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource parachute. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource performancebrowser. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource ipb. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource reload. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource resourcebrowser. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource resourcemanager. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource scoreboard. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource spawnmanager. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource voice. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource votemanager. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource webadmin. Check it exists.
+[20-04-15 02:25:54] ERROR: Couldn't find resource play. Check it exists.
+[20-04-15 02:25:54] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[20-04-15 02:25:54] WARNING: <owner_email_address> not set
+[20-04-15 02:25:54] Server started and is ready to accept connections!
+[20-04-15 02:25:54] To stop the server, type 'shutdown' or press Ctrl-C
+[20-04-15 02:25:54] Type 'help' for a list of commands.
+[20-04-15 02:25:54] Querying MTA master server... success! (Auto detected IP:46.72.77.163)
+[20-04-15 02:26:30] Server stopped!
+[20-04-15 02:26:30] Stopping resources...
+[20-04-15 02:26:30] Closing SQLite3 database
+==================================================================
+= Multi Theft Auto: San Andreas v1.5.7 [64 bit]
+==================================================================
+= Server name      : Default MTA Server
+= Server IP address: auto
+= Server port      : 22003
+= 
+= Log file         : ..Hub/LVA_MTA/mods/deathmatch/logs/server.log
+= Maximum players  : 32
+= HTTP port        : 22005
+= Voice Chat       : Disabled
+= Bandwidth saving : Medium
+==================================================================
+[20-04-15 02:28:21] Compacting accounts database 'internal.db' ...
+[20-04-15 02:28:22] Resources: 196 loaded, 0 failed
+[20-04-15 02:28:22] Compacting database 'registry.db' ...
+[20-04-15 02:28:22] Starting resources...
+[20-04-15 02:28:22] Admin access list successfully updated 
+[20-04-15 02:28:22] INFO: Admin added 507 missing rights
+[20-04-15 02:28:22] Server minclientversion is now 1.5.7-9.20358.0
+[20-04-15 02:28:22] Gamemode 'play' started.
+[20-04-15 02:28:22] Querying MTA master server... success! (Auto detected IP:46.72.77.163)
+[20-04-15 02:28:22] Authorized serial account protection is enabled for the ACL group(s): `Admin`  See http://mtasa.com/authserial
+[20-04-15 02:28:22] WARNING: <owner_email_address> not set
+[20-04-15 02:28:22] Server started and is ready to accept connections!
+[20-04-15 02:28:22] To stop the server, type 'shutdown' or press Ctrl-C
+[20-04-15 02:28:22] Type 'help' for a list of commands.
+[20-04-15 02:28:55] Available commands:
+
+start                    stop                     stopall                  
+restart                  refresh                  refreshall               
+list                     info                     upgrade                  
+check                    say                      teamsay                  
+msg                      me                       nick                     
+login                    logout                   chgmypass                
+addaccount               delaccount               chgpass                  
+shutdown                 aexec                    whois                    
+debugscript              help                     loadmodule               
+unloadmodule             reloadmodule             ver                      
+sver                     ase                      openports                
+debugdb                  reloadbans               aclrequest               
+authserial               reloadacl                debugjoinflood           
+debuguptime              sfakelag                 
+[20-04-15 02:28:58] * Syntax: stop <resource-name>
+[20-04-15 02:29:05] SHUTDOWN: Got shutdown command from Console (No reason specified)
+[20-04-15 02:29:05] Server stopped!
+[20-04-15 02:29:05] Stopping resources.......................
+[20-04-15 02:29:05] Closing SQLite3 database
