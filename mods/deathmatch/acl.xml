@@ -23,6 +23,7 @@
         <object name="resource.admin"></object>
         <object name="resource.webadmin"></object>
         <object name="resource.acpanel"></object>
+        <object name="user.Buba1eh"></object>
     </group>
     <group name="Console">
         <acl name="Moderator"></acl>
