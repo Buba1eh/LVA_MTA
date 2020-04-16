@@ -107,20 +107,20 @@ function eventTriggered ( source,killer,weapon,bodypart,suicide,usedVehicle )
 		if suicide then
 			local weaponName = getWeaponNameFromID ( weapon )
 			if weaponName then
-				outputConsoleKillMessage ( "* "..getPlayerName(source).." killed himself. ("..weaponName..")" )
+				outputConsoleKillMessage ( "* "..getPlayerName(source).." наложил на себя руки. ("..weaponName..")" )
 			else
-				outputConsoleKillMessage ( "* "..getPlayerName(source).." killed himself."..extra )
+				outputConsoleKillMessage ( "* "..getPlayerName(source).." наложил на себя руки."..extra )
 			end
 		else
 			local weaponName = getWeaponNameFromID ( weapon )
 			if weaponName then
-				outputConsoleKillMessage ( "* "..getPlayerName(killer).." killed "..getPlayerName(source)..". ("..weaponName..")" )
+				outputConsoleKillMessage ( "* "..getPlayerName(killer).." убил "..getPlayerName(source)..". ("..weaponName..")" )
 			else
-				outputConsoleKillMessage ( "* "..getPlayerName(killer).." killed "..getPlayerName(source).."."..extra )
+				outputConsoleKillMessage ( "* "..getPlayerName(killer).." убил "..getPlayerName(source).."."..extra )
 			end
 		end
 	else
-		outputConsoleKillMessage ( "* "..getPlayerName(source).." died."..extra )
+		outputConsoleKillMessage ( "* "..getPlayerName(source).." умер."..extra )
 	end
 	--
 end

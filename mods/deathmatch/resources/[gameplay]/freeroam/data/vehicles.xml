@@ -1,6 +1,6 @@
 <catalog type="vehicle">
-	<group name="Aircraft">
-		<group name="Helicopters">
+	<group name="Воздушный транспорт">
+		<group name="Вертолёты">
 			<vehicle id="548" name="Cargobob" />
 			<vehicle id="425" name="Hunter" />
 			<vehicle id="417" name="Leviathan" />
@@ -11,7 +11,7 @@
 			<vehicle id="447" name="Seasparrow" />
 			<vehicle id="469" name="Sparrow" />
 		</group>
-		<group name="Planes, Jets and Airlines">
+		<group name="Самолёты">
 			<vehicle id="592" name="Andromada" />
 			<vehicle id="577" name="AT-400" />
 			<vehicle id="511" name="Beagle" />
@@ -25,8 +25,8 @@
 			<vehicle id="513" name="Stuntplane" />
 		</group>
 	</group>
-	<group name="Bikes">
-		<group name="Motorbikes">
+	<group name="Двухколёсный транспорт">
+		<group name="Мотоциклы">
 			<vehicle id="581" name="BF-400" />
 			<vehicle id="462" name="Faggio" />
 			<vehicle id="521" name="FCR-900" />
@@ -39,13 +39,13 @@
 			<vehicle id="586" name="Wayfarer" />
 			<vehicle id="471" name="Quadbike" />
 		</group>
-		<group name="Bicycles">
+		<group name="Велосипеды">
 			<vehicle id="509" name="Bike" />
 			<vehicle id="481" name="BMX" />
 			<vehicle id="510" name="Mountain bike" />
 		</group>
 	</group>
-	<group name="Boats">
+	<group name="Лодки">
 		<vehicle id="472" name="Coastguard" />
 		<vehicle id="473" name="Dinghy" />
 		<vehicle id="493" name="Jetmax" />
@@ -57,8 +57,8 @@
 		<vehicle id="446" name="Squalo" />
 		<vehicle id="454" name="Tropic" />
 	</group>
-	<group name="Cars">
-		<group name="Sports Cars">
+	<group name="Машины">
+		<group name="Спортивные машины">
 			<vehicle id="602" name="Alpha" />
 			<vehicle id="429" name="Banshee" />
 			<vehicle id="402" name="Buffalo" />
@@ -78,7 +78,7 @@
 			<vehicle id="555" name="Windsor" />
 			<vehicle id="477" name="ZR-350" />
 		</group>
-		<group name="Lowriders">
+		<group name="Лоурайдеры">
 			<vehicle id="536" name="Blade" />
 			<vehicle id="575" name="Broadway" />
 			<vehicle id="518" name="Buccaneer" />
@@ -89,7 +89,7 @@
 			<vehicle id="576" name="Tornado" />
 			<vehicle id="412" name="Voodoo" />
 		</group>
-		<group name="2-Door">
+		<group name="Двухдверные">
 			<vehicle id="496" name="Blista Compact" />
 			<vehicle id="401" name="Bravura" />
 			<vehicle id="527" name="Cadrona" />
@@ -106,7 +106,7 @@
 			<vehicle id="549" name="Tampa" />
 			<vehicle id="491" name="Virgo" />
 		</group>
-		<group name="4-Door">
+		<group name="Четырёхдверные">
 			<vehicle id="445" name="Admiral" />
 			<vehicle id="438" name="Cabbie" />
 			<vehicle id="507" name="Elegant" />
@@ -130,7 +130,7 @@
 			<vehicle id="529" name="Willard" />
 		</group>
 	</group>
-	<group name="Emergency">
+	<group name="Неотложная помощь">
 		<vehicle id="416" name="Ambulance" />
 		<vehicle id="433" name="Barracks" />
 		<vehicle id="427" name="Enforcer" />
@@ -145,8 +145,8 @@
 		<vehicle id="432" name="Rhino" />
 		<vehicle id="601" name="S.W.A.T." />
 	</group>
-	<group name="Heavy Vehicles">
-		<group name="Industrial">
+	<group name="Тяжёлый транспорт">
+		<group name="Промышленный транспорт">
 			<vehicle id="524" name="Cement truck" />
 			<vehicle id="578" name="DFT-30" />
 			<vehicle id="486" name="Dozer" />
@@ -163,7 +163,7 @@
 			<vehicle id="408" name="Trashmaster" />
 			<vehicle id="552" name="Utility van" />
 		</group>
-		<group name="Trailers">
+		<group name="Трейлеры">
 			<vehicle id="606" name="Baggage trailer (covered)" />
 			<vehicle id="607" name="Baggage trailer (Uncovered)" />
 			<vehicle id="610" name="Farm trailer" />
@@ -177,7 +177,7 @@
 			<vehicle id="450" name="Trailer 3" />
 			<vehicle id="591" name="Trailer 4" />
 		</group>
-		<group name="Trucks">
+		<group name="Грузовики">
 			<vehicle id="499" name="Benson" />
 			<vehicle id="609" name="Black Boxville" />
 			<vehicle id="422" name="Bobcat" />
@@ -190,7 +190,7 @@
 			<vehicle id="456" name="Yankee" />
 			<vehicle id="554" name="Yosemite" />
 		</group>
-		<group name="Vans">
+		<group name="Фургоны">
 			<vehicle id="459" name="Berkley's RC van" />
 			<vehicle id="482" name="Burrito" />
 			<vehicle id="483" name="Camper" />
@@ -201,8 +201,8 @@
 			<vehicle id="440" name="Rumpo" />
 		</group>
 	</group>
-	<group name="Misc">
-		<group name="Other">
+	<group name="Разное">
+		<group name="Неординарный транспорт">
 			<vehicle id="485" name="Baggage" />
 			<vehicle id="568" name="Bandito" />
 			<vehicle id="424" name="BF Injection" />
@@ -229,7 +229,7 @@
 			<vehicle id="583" name="Tug" />
 			<vehicle id="539" name="Vortex" />
 		</group>
-		<group name="RC Vehicles">
+		<group name="Машинки на дистанционном управлении">
 			<vehicle id="441" name="RC Bandit" />
 			<vehicle id="464" name="RC Baron" />
 			<vehicle id="594" name="RC Flower Pot" />
@@ -238,7 +238,7 @@
 			<vehicle id="564" name="RC Tiger" />
 		</group>
 	</group>
-	<group name="SUVs and Wagons">
+	<group name="Внедорожники">
 		<vehicle id="589" name="Club" />
 		<vehicle id="579" name="Huntley" />
 		<vehicle id="400" name="Landstalker" />

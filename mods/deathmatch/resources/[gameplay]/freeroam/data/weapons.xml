@@ -1,29 +1,29 @@
 <catalog type="weapon">
 	<group name="Hand">
-		<weapon id="1" name="Brass knuckles" />
+		<weapon id="1" name="Кастет" />
 	</group>
 
 	<group name="Melee">
-		<weapon id="5" name="Baseball bat" />
-		<weapon id="15" name="Cane" />
-		<weapon id="9" name="Chainsaw" />
-		<weapon id="2" name="Golf club" />
-		<weapon id="7" name="Pool cue" />
-		<weapon id="8" name="Katana" />
-		<weapon id="4" name="Knife" />
-		<weapon id="3" name="Nightstick" />
-		<weapon id="6" name="Shovel" />
+		<weapon id="5" name="Бейсбольная бита" />
+		<weapon id="15" name="Трость" />
+		<weapon id="9" name="Бензопила" />
+		<weapon id="2" name="Клюшка для гольфа" />
+		<weapon id="7" name="Кий" />
+		<weapon id="8" name="Катана" />
+		<weapon id="4" name="Нож" />
+		<weapon id="3" name="Дубинка" />
+		<weapon id="6" name="Лопата" />
 	</group>
 
 	<group name="Handguns">
 		<weapon id="24" name="Desert eagle" />
-		<weapon id="22" name="Pistol" />
-		<weapon id="23" name="Silenced" />
+		<weapon id="22" name="Пистолет" />
+		<weapon id="23" name="Пистолет с глушителем" />
 	</group>
 
 	<group name="Shotguns">
-		<weapon id="26" name="Sawn-off shotgun" />
-		<weapon id="25" name="Shotgun" />
+		<weapon id="26" name="Обрез" />
+		<weapon id="25" name="Дробовик" />
 		<weapon id="27" name="SPAZ-12" />
 	</group>
 
@@ -44,33 +44,33 @@
 	</group>
 
 	<group name="Heavy weapons">
-		<weapon id="37" name="Flame thrower" />
-		<weapon id="36" name="Heat seeking RPG" />
-		<weapon id="38" name="Minigun" />
-		<weapon id="35" name="Rocket launcher" />
+		<weapon id="37" name="Огнемёт" />
+		<weapon id="36" name="Самонаводящийся РПГ" />
+		<weapon id="38" name="Миниган" />
+		<weapon id="35" name="Пусковая установка" />
 	</group>
 
 	<group name="Projectiles">
-		<weapon id="16" name="Grenade" />
-		<weapon id="18" name="Molotov" />
-		<weapon id="39" name="Satchel" />
-		<weapon id="40" name="Satchel detonator" />
-		<weapon id="17" name="Tear gas" />
+		<weapon id="16" name="Граната" />
+		<weapon id="18" name="Молотов" />
+		<weapon id="39" name="C4" />
+		<weapon id="40" name="Детонатор C4" />
+		<weapon id="17" name="Слезоточивый газ" />
 	</group>
 
 	<group name="Special">
-		<weapon id="41" name="Spraycan" />
-		<weapon id="43" name="Camera" />
-		<weapon id="42" name="Fire extinguisher" />
-		<weapon id="45" name="Infrared goggles" />
-		<weapon id="44" name="Night vision goggles" />
-		<weapon id="46" name="Parachute" />
+		<weapon id="41" name="Аэрозоль" />
+		<weapon id="43" name="Камера" />
+		<weapon id="42" name="Огнетушитель" />
+		<weapon id="45" name="Инфракрасные очки" />
+		<weapon id="44" name="Очки ночного видения" />
+		<weapon id="46" name="Парашют" />
 	</group>
 
 	<group name="Other">
-		<weapon id="14" name="Flowers" />
-		<weapon id="10" name="Long dildo" />
-		<weapon id="11" name="Short dildo" />
-		<weapon id="12" name="Vibrator" />
+		<weapon id="14" name="Цветы" />
+		<weapon id="10" name="Длинный дилдо" />
+		<weapon id="11" name="Короткий дилдл" />
+		<weapon id="12" name="Вибратор" />
 	</group>
 </catalog>

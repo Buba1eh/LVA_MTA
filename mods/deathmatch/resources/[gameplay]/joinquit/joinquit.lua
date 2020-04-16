@@ -24,9 +24,9 @@ addEventHandler('onClientPlayerJoin', root,
 	function()
 
 		if showColorCodes then
-			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' has joined the game', 255, 100, 100, true)
+			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' зашёл в игру', 255, 100, 100, true)
 		else
-			outputChatBox('* ' .. getPlayerName(source) .. ' has joined the game', 255, 100, 100)
+			outputChatBox('* ' .. getPlayerName(source) .. ' зашёл в игру', 255, 100, 100)
 		end
 
 	end
@@ -37,9 +37,9 @@ addEventHandler('onClientPlayerChangeNick', root,
 	function(oldNick, newNick)
 
 		if showColorCodes then
-			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. oldNick .. defaultHexCode .. ' is now known as ' .. RGBToHex(getPlayerNametagColor(source)) .. newNick, 255, 100, 100, true)
+			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. oldNick .. defaultHexCode .. ' теперь известен как ' .. RGBToHex(getPlayerNametagColor(source)) .. newNick, 255, 100, 100, true)
 		else
-			outputChatBox('* ' .. oldNick .. ' is now known as ' .. newNick, 255, 100, 100)
+			outputChatBox('* ' .. oldNick .. ' теперь известен как ' .. newNick, 255, 100, 100)
 		end
 
 	end
@@ -50,9 +50,9 @@ addEventHandler('onClientPlayerQuit', root,
 	function(reason)
 
 		if showColorCodes then
-			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' has left the game [' .. reason .. ']', 255, 100, 100, true)
+			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' вышел из игры [' .. reason .. ']', 255, 100, 100, true)
 		else
-			outputChatBox('* ' .. getPlayerName(source) .. ' has left the game [' .. reason .. ']', 255, 100, 100)
+			outputChatBox('* ' .. getPlayerName(source) .. ' вышел из игры [' .. reason .. ']', 255, 100, 100)
 		end
 
 	end

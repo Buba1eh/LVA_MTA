@@ -1,19 +1,19 @@
 <catalog type="stat">
-	<group name="Body">
-		<stat name="Fat" id="21" />
-		<stat name="Muscle" id="23" />
-		<stat name="Max health" id="24" />
+	<group name="Тело">
+		<stat name="Жир" id="21" />
+		<stat name="Мышцы" id="23" />
+		<stat name="Здоровье" id="24" />
 	</group>
-	<group name="Weapon skill">
+	<group name="Оружейные способности">
 		<stat name="AK-47" id="77" />
 		<stat name="Desert eagle" id="71" />
 		<stat name="M4" id="78" />
 		<stat name="MP5" id="76" />
-		<stat name="Pistol" id="69" />
-		<stat name="Sawnoff shotgun" id="73" />
-		<stat name="Shotgun" id="72" />
-		<stat name="Silenced pistol" id="70" />
-		<stat name="Sniper rifle" id="79" />
+		<stat name="Пистолет" id="69" />
+		<stat name="Обрез" id="73" />
+		<stat name="Дробовик" id="72" />
+		<stat name="Пистолет с глушителем" id="70" />
+		<stat name="Снайперская винтовка" id="79" />
 		<stat name="SPAZ-12" id="74" />
 		<stat name="Uzi" id="75" />
 	</group>
