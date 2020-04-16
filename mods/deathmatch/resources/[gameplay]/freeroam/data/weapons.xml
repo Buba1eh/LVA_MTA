@@ -1,9 +1,7 @@
 <catalog type="weapon">
-	<group name="Hand">
-		<weapon id="1" name="Кастет" />
-	</group>
 
-	<group name="Melee">
+	<group name="Ближний бой">
+		<weapon id="1" name="Кастет" />
 		<weapon id="5" name="Бейсбольная бита" />
 		<weapon id="15" name="Трость" />
 		<weapon id="9" name="Бензопила" />
@@ -15,42 +13,42 @@
 		<weapon id="6" name="Лопата" />
 	</group>
 
-	<group name="Handguns">
+	<group name="Пистолеты">
 		<weapon id="24" name="Desert eagle" />
 		<weapon id="22" name="Пистолет" />
 		<weapon id="23" name="Пистолет с глушителем" />
 	</group>
 
-	<group name="Shotguns">
+	<group name="Дробовики">
 		<weapon id="26" name="Обрез" />
 		<weapon id="25" name="Дробовик" />
 		<weapon id="27" name="SPAZ-12" />
 	</group>
 
-	<group name="Sub-machine guns">
+	<group name="Пистолеты-пулемёты">
 		<weapon id="29" name="MP5" />
 		<weapon id="32" name="TEC-9" />
 		<weapon id="28" name="Uzi" />
 	</group>
 
-	<group name="Machine guns">
+	<group name="Пулемёты">
 		<weapon id="30" name="AK47" />
 		<weapon id="31" name="M4" />
 	</group>
 
-	<group name="Rifles">
+	<group name="Винтовки">
 		<weapon id="33" name="Country sniper" />
 		<weapon id="34" name="Sniper" />
 	</group>
 
-	<group name="Heavy weapons">
+	<group name="Тяжёлое вооружение">
 		<weapon id="37" name="Огнемёт" />
 		<weapon id="36" name="Самонаводящийся РПГ" />
 		<weapon id="38" name="Миниган" />
 		<weapon id="35" name="Пусковая установка" />
 	</group>
 
-	<group name="Projectiles">
+	<group name="Метательное">
 		<weapon id="16" name="Граната" />
 		<weapon id="18" name="Молотов" />
 		<weapon id="39" name="C4" />
@@ -58,7 +56,7 @@
 		<weapon id="17" name="Слезоточивый газ" />
 	</group>
 
-	<group name="Special">
+	<group name="Специальное">
 		<weapon id="41" name="Аэрозоль" />
 		<weapon id="43" name="Камера" />
 		<weapon id="42" name="Огнетушитель" />
@@ -67,7 +65,7 @@
 		<weapon id="46" name="Парашют" />
 	</group>
 
-	<group name="Other">
+	<group name="Другое">
 		<weapon id="14" name="Цветы" />
 		<weapon id="10" name="Длинный дилдо" />
 		<weapon id="11" name="Короткий дилдл" />

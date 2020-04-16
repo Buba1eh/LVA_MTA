@@ -46,9 +46,9 @@
 		<!-- is running without having to refresh.                                                     -->
 
 
-		<setting name="*spawnmaponstart" value="true" />
+		<setting name="*spawnmaponstart" value="false" />
 		<setting name="*spawnmapondeath" value="false" />
-		<setting name="*welcometextonstart" value="true"
+		<setting name="*welcometextonstart" value="false"
 					friendlyname="Welcome text on start"
 					accept="true,false"
 					group="Misc"/>
@@ -60,12 +60,12 @@
 					/>
 		<setting name="*alpha" value="true" />
 		<setting name="*anim" value="true" />
-		<setting name="*clothes" value="true" />
+		<setting name="*clothes" value="false" />
 		<setting name="*createvehicle" value="true" />
-		<setting name="*gamespeed/enabled" value="true" />
+		<setting name="*gamespeed/enabled" value="false" />
 		<setting name="*gamespeed/min" value="[0.2]" />
 		<setting name="*gamespeed/max" value="[3.0]" />
-		<setting name="*gravity/enabled" value="true" />
+		<setting name="*gravity/enabled" value="false" />
 		<setting name="*gravity/min" value="[0]" />
 		<setting name="*gravity/max" value="[0.1]" />
 		<setting name="*jetpack" value="true" />
@@ -77,9 +77,9 @@
 		<setting name="*setskin" value="true" />
 		<setting name="*setstyle" value="true" />
 		<setting name="*stats" value="true" />
-		<setting name="*upgrades" value="true" />
+		<setting name="*upgrades" value="false" />
 		<setting name="*warp" value="true" />
-		<setting name="*weapons/enabled" value="true" />          <!-- Can players give themselves weapons? -->
+		<setting name="*weapons/enabled" value="false" />          <!-- Can players give themselves weapons? -->
 		<setting name="*weapons/vehiclesenabled" value="true" />  <!-- Can players fire vehicle weapons? -->
 		<setting name="*weapons/disallowed" value="[[38]]" />     <!-- Comma-separated list of specific weapon ID's that players are not allowed to give to themselves -->
 		<setting name="*weapons/kniferestrictions" value="true" />     <!-- Stealth kills are restricted when warping and changing position for 5 seconds -->
@@ -97,8 +97,8 @@
 		<setting name="*chat/mainChatDelay" value="1000" />   <!-- Miliseconds between each message a player can send through main chat -->
 		<setting name="*chat/blockRepeatMessages" value="true" />   <!-- Prevent a player from saying the same thing twice in a row to spam -->
 		<setting name="*gui/antiram" value="true" /> <!-- Allow player to use vehicle ghostmode (anti-ram) from F1? -->
-		<setting name="*gui/disablewarp" value="true" /> <!-- Allow player to prevent others warping to them from F1? -->
-		<setting name="*gui/disableknife" value="true" /> <!-- Allow player to prevent themselves from getting knifekilled and vice versa (instakilled from behind) from F1? -->
+		<setting name="*gui/disablewarp" value="false" /> <!-- Allow player to prevent others warping to them from F1? -->
+		<setting name="*gui/disableknife" value="false" /> <!-- Allow player to prevent themselves from getting knifekilled and vice versa (instakilled from behind) from F1? -->
 		<setting name="@command_spam_protection" value="true"
 					friendlyname="Command Spam Protection"
 					accept="true,false"
