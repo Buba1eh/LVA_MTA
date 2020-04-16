@@ -77,6 +77,7 @@ local function spawn(player)
 	if player and isElement(player) then
 		local x,y,z,r = unpack(spawnpoints[math.random(1,#spawnpoints)])
 		--spawnPlayer(player,x+math.random(-3,3),y+math.random(-3,3),z,r,validSkins[math.random(1,#validSkins)],0,0)
+		setPlayerBlurLevel(player, 0)
 		spawnPlayer(player, x, y, z, r, 0, 0, 0)
 		fadeCamera(player, true)
 		setCameraTarget(player, player)
@@ -164,6 +165,7 @@ end
 local function initScript()
 
 	resetMapInfo()
+	setHeatHaze(0)
 	local players = getElementsByType("player")
 
 	for _,player in ipairs(players) do spawn(player) end
