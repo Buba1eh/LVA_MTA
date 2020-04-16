@@ -1,2 +1,3 @@
 *.log
 *.db
+mods/deathmatch/resource-cache/*
