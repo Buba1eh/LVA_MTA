@@ -27,8 +27,13 @@
 	- Скины
 	- Перевод панели администратора
 	- Перевод freeroam панели
+## Шаблоны:
+  - [<span style="color: blue">Шаблон для замены скина</span>](https://bubahelp.ru/downloads/skin_template.zip)
+  _(инструкция внутри)_
 ## Ссылки:
 - [<span style="color: blue">Замена транспорта (рус гайд)</span>](https://forum.mtasa.com/topic/51176-%D1%83%D1%80%D0%BE%D0%BA-%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0-%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0/)
 - [<span style="color: blue">Загрузка моделек #1</span>](https://www.gtainside.com/en/news.php)
-_Модели выбираем аккуратно. Признаком хорошей модели является ее размер (~5мб). Если у машины есть отражения или крутой салон, то отбрасываем._
+_(Модели выбираем аккуратно. Признаком хорошей модели является ее размер (~5мб). Если у машины есть отражения или крутой салон, то отбрасываем)_
 - [<span style="color: blue">MTA:SA Wiki</span>](https://wiki.multitheftauto.com/wiki/Main_Page)
+- [<span style="color: blue">ID скинов</span>](https://wiki.multitheftauto.com/wiki/All_Skins_Page)
+- [<span style="color: blue">ID машин</span>](https://wiki.multitheftauto.com/wiki/Vehicle_IDs)
