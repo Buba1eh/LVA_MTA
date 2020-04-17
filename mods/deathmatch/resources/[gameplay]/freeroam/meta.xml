@@ -75,12 +75,12 @@
 		<setting name="*hidecolortext" value="true" />            <!-- Hide player colorcode *text* in F1 warp menu & map? -->
 		<setting name="*repair" value="true" />
 		<setting name="*setskin" value="true" />
-		<setting name="*setstyle" value="true" />
-		<setting name="*stats" value="true" />
+		<setting name="*setstyle" value="false" />
+		<setting name="*stats" value="false" />
 		<setting name="*upgrades" value="false" />
 		<setting name="*warp" value="true" />
 		<setting name="*weapons/enabled" value="false" />          <!-- Can players give themselves weapons? -->
-		<setting name="*weapons/vehiclesenabled" value="true" />  <!-- Can players fire vehicle weapons? -->
+		<setting name="*weapons/vehiclesenabled" value="false" />  <!-- Can players fire vehicle weapons? -->
 		<setting name="*weapons/disallowed" value="[[38]]" />     <!-- Comma-separated list of specific weapon ID's that players are not allowed to give to themselves -->
 		<setting name="*weapons/kniferestrictions" value="true" />     <!-- Stealth kills are restricted when warping and changing position for 5 seconds -->
 		<setting name="*vehicles/maxidletime" value="[300000]" />  <!-- Time in ms before a vehicle without passengers gets destroyed. Any value below 0 will disable this -->
@@ -94,10 +94,10 @@
 		-->
 		<setting name="*vehicles/disallowed_warp" value="[[425, 520, 476, 447, 464, 432]]" />
 
-		<setting name="*chat/mainChatDelay" value="1000" />   <!-- Miliseconds between each message a player can send through main chat -->
+		<setting name="*chat/mainChatDelay" value="500" />   <!-- Miliseconds between each message a player can send through main chat -->
 		<setting name="*chat/blockRepeatMessages" value="true" />   <!-- Prevent a player from saying the same thing twice in a row to spam -->
 		<setting name="*gui/antiram" value="true" /> <!-- Allow player to use vehicle ghostmode (anti-ram) from F1? -->
-		<setting name="*gui/disablewarp" value="false" /> <!-- Allow player to prevent others warping to them from F1? -->
+		<setting name="*gui/disablewarp" value="true" /> <!-- Allow player to prevent others warping to them from F1? -->
 		<setting name="*gui/disableknife" value="false" /> <!-- Allow player to prevent themselves from getting knifekilled and vice versa (instakilled from behind) from F1? -->
 		<setting name="@command_spam_protection" value="true"
 					friendlyname="Command Spam Protection"

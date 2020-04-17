@@ -170,18 +170,18 @@ end
 
 wndSkin = {
 	'wnd',
-	text = 'Set skin',
-	width = 250,
+	text = 'Установить скин',
+	width = 280,
 	x = -20,
 	y = 0.3,
 	controls = {
 		{
 			'lst',
 			id='skinlist',
-			width=230,
-			height=290,
+			width=255,
+			height=400,
 			columns={
-				{text='Skin', attr='name'}
+				{text='Скин', attr='name'}
 			},
 			rows={xml='data/skins.xml', attrs={'id', 'name'}},
 			onitemclick=showSkinID,
@@ -189,8 +189,8 @@ wndSkin = {
 			DoubleClickSpamProtected=true,
 		},
 		{'txt', id='skinid', text='', width=50},
-		{'btn', id='set', onclick=applySkin, ClickSpamProtected = true},
-		{'btn', id='close', closeswindow=true}
+		{'btn', id='set', onclick=applySkin, ClickSpamProtected = true, text='Установить', width=80},
+		{'btn', id='close', closeswindow=true, text='Закрыть', width=70}
 	},
 	oncreate = skinInit
 }
@@ -250,27 +250,27 @@ bindKey("lshift", "down", stopAnimation)
 
 wndAnim = {
 	'wnd',
-	text = 'Set animation',
-	width = 250,
+	text = 'Установить анимацию',
+	width = 280,
 	x = -20,
 	y = 0.3,
 	controls = {
 		{
 			'lst',
 			id='animlist',
-			width=230,
-			height=290,
+			width=255,
+			height=400,
 			columns={
-				{text='Animation', attr='name'}
+				{text='Анимации', attr='name'}
 			},
 			rows={xml='data/animations.xml', attrs={'name'}},
 			expandlastlevel=false,
 			onitemdoubleclick=applyAnimation,
 			DoubleClickSpamProtected=true,
 		},
-		{'btn', id='set', onclick=applyAnimation, ClickSpamProtected=true},
-		{'btn', id='stop', onclick=stopAnimation},
-		{'btn', id='close', closeswindow=true}
+		{'btn', id='set', onclick=applyAnimation, ClickSpamProtected=true, text='Запустить', width=80},
+		{'btn', id='stop', onclick=stopAnimation, text='Остановить', width=80},
+		{'btn', id='close', closeswindow=true, text='Закрыть'}
 	}
 }
 
@@ -710,17 +710,17 @@ wndGravity = {
 local function warpMe(targetPlayer)
 
 	if not g_settings["warp"] then
-		errMsg("Warping is disallowed!")
+		errMsg("Варп отключён!")
 		return
 	end
 
 	if targetPlayer == localPlayer then
-		errMsg("You can't warp to yourself!")
+		errMsg("Ты не можешь телепортироваться к себе!")
 		return
 	end
 
 	if g_PlayerData[targetPlayer].warping then
-		errMsg("This player has disabled warping to them!")
+		errMsg("Игрок запретил варпаться!")
 		return
 	end
 
@@ -791,7 +791,7 @@ end
 
 wndWarp = {
 	'wnd',
-	text = 'Warp to player',
+	text = 'Варп',
 	width = 300,
 	controls = {
 		{'txt', id='search', text='', width = 280, onchanged=warpUpdate},
@@ -801,13 +801,13 @@ wndWarp = {
 			width=280,
 			height=330,
 			columns={
-				{text='Player', attr='name'}
+				{text='Игрок', attr='name'}
 			},
 			onitemdoubleclick=warpTo,
 			DoubleClickSpamProtected=true,
 		},
-		{'btn', id='warp', onclick=warpTo, ClickSpamProtected=true},
-		{'btn', id='cancel', closeswindow=true}
+		{'btn', id='warp', onclick=warpTo, ClickSpamProtected=true, text='Варп', width=50},
+		{'btn', id='cancel', closeswindow=true, text='Закрыть', width=65}
 	},
 	oncreate = warpInit
 }
@@ -967,7 +967,7 @@ end
 
 wndBookmarks = {
 	'wnd',
-	text = 'Bookmarks',
+	text = 'Телепорт',
 	width = 400,
 	x = -300,
 	y = 0.2,
@@ -975,16 +975,16 @@ wndBookmarks = {
 		{
 			'lst',
 			id='bookmarklist',
-			width=400,
+			width=380,
 			columns={
-				{text='Name', attr='name', width=0.3},
-				{text='Zone', attr='zone', width=0.6}
+				{text='Название', attr='name', width=0.9},
+				--{text='Zone', attr='zone', width=0.6}
 			}
-		},
-		{'txt', id='bookmarkname', text='', width=225},
-		{'btn', id='save current location', onclick=saveLocation, width=150},
-		{'btn', id='delete selected location', onclick=deleteLocation, width=225},
-		{'btn', id='close', closeswindow=true, width=150}
+		}
+		--{'txt', id='bookmarkname', text='', width=225},
+		--{'btn', id='save current location', onclick=saveLocation, width=150},
+		--{'btn', id='delete selected location', onclick=deleteLocation, width=225},
+		--{'btn', id='close', closeswindow=true, width=150}
 	},
 	oncreate = initBookmarks
 }
@@ -1437,7 +1437,7 @@ end
 
 wndCreateVehicle = {
 	'wnd',
-	text = 'Create vehicle',
+	text = 'Создать транспорт',
 	width = 300,
 	controls = {
 		{
@@ -1446,14 +1446,14 @@ wndCreateVehicle = {
 			width=280,
 			height=340,
 			columns={
-				{text='Vehicle', attr='name'}
+				{text='Транспорт', attr='name'}
 			},
 			rows={xml='data/vehicles.xml', attrs={'id', 'name'}},
 			onitemdoubleclick=createSelectedVehicle,
 			DoubleClickSpamProtected=true,
 		},
-		{'btn', id='create', onclick=createSelectedVehicle, ClickSpamProtected=true},
-		{'btn', id='close', closeswindow=true}
+		{'btn', id='create', onclick=createSelectedVehicle, ClickSpamProtected=true, text='Создать', width=60},
+		{'btn', id='close', closeswindow=true, text='Закрыть', width=60}
 	}
 }
 
@@ -1824,25 +1824,25 @@ end
 
 wndTime = {
 	'wnd',
-	text = 'Set time',
-	width = 220,
+	text = 'Установить время',
+	width = 250,
 	controls = {
 		{
 			'lst',
 			id='timelist',
-			width=200,
+			width=230,
 			height=150,
 			columns={
-				{text='Time', attr='name'}
+				{text='Время', attr='name'}
 			},
 			rows={
-				{name='Midnight',  h=0, m=0},
-				{name='Dawn',      h=5, m=0},
-				{name='Morning',   h=9, m=0},
-				{name='Noon',      h=12, m=0},
-				{name='Afternoon', h=15, m=0},
-				{name='Evening',   h=20, m=0},
-				{name='Night',     h=22, m=0}
+				{name='Полночь',  h=0, m=0},
+				{name='Рассвет',      h=5, m=0},
+				{name='Утро',   h=9, m=0},
+				{name='Полдень',      h=12, m=0},
+				{name='После полудня', h=15, m=0},
+				{name='Вечер',   h=20, m=0},
+				{name='Ночь',     h=22, m=0}
 			},
 			onitemclick=selectTime,
 			ondoubleclick=applyTime
@@ -1850,8 +1850,8 @@ wndTime = {
 		{'txt', id='hours', text='', width=40},
 		{'lbl', text=':'},
 		{'txt', id='minutes', text='', width=40},
-		{'btn', id='ok', onclick=applyTime},
-		{'btn', id='cancel', closeswindow=true}
+		{'btn', id='ok', onclick=applyTime, text='Ок', width=30},
+		{'btn', id='cancel', closeswindow=true, text='Закрыть', width=60}
 	},
 	oncreate = timeInit
 }
@@ -1906,7 +1906,7 @@ end
 
 wndWeather = {
 	'wnd',
-	text = 'Set weather',
+	text = 'Погода',
 	width = 250,
 	controls = {
 		{
@@ -1915,13 +1915,13 @@ wndWeather = {
 			width=230,
 			height=290,
 			columns = {
-				{text='Weather type', attr='name'}
+				{text='Тип погоды', attr='name'}
 			},
 			rows={xml='data/weather.xml', attrs={'id', 'name'}},
 			onitemdoubleclick=applyWeather
 		},
-		{'btn', id='ok', onclick=applyWeather},
-		{'btn', id='cancel', closeswindow=true}
+		{'btn', id='ok', onclick=applyWeather, text='Ok', width=30},
+		{'btn', id='cancel', closeswindow=true, text='Закрыть', width=60}
 	}
 }
 
@@ -2023,7 +2023,7 @@ function toggleWarping()
 
 	local state = guiCheckBoxGetSelected( getControl(wndMain, 'disablewarp') )
 	triggerServerEvent("onFreeroamLocalSettingChange",localPlayer,"warping",state)
-	outputChatBox("You "..(state and "disabled" or "enabled").." others warping to you",255,255,0)
+	outputChatBox("Варп к тебе "..(state and "запрещён" or "разрешён"),255,255,0)
 
 end
 
@@ -2039,7 +2039,7 @@ function toggleGhostmode()
 
 	local state = guiCheckBoxGetSelected( getControl(wndMain, 'antiram') )
 	triggerServerEvent("onFreeroamLocalSettingChange",localPlayer,"ghostmode",state)
-	outputChatBox("You "..(state and "disabled" or "enabled").." other players ramming your vehicle",255,255,0)
+	outputChatBox("Антитаран "..(state and "включён" or "отключён"),255,255,0)
 
 
 end
@@ -2138,65 +2138,69 @@ addCommandHandler('kill', killLocalPlayer)
 
 wndMain = {
 	'wnd',
-	text = 'FR GUI',
+	text = 'Freeroam Menu',
 	x = 10,
-	y = 150,
+	y = 230,
 	width = 280,
 	controls = {
-		{'lbl', text='Local player'},
+		{'lbl', text='Игрок:'},
 		{'br'},
-		{'btn', id='kill', onclick=killLocalPlayer},
-		{'btn', id='skin', window=wndSkin},
-		{'btn', id='anim', window=wndAnim},
-		{'btn', id='weapon', window=wndWeapon},
-		{'btn', id='clothes', window=wndClothes},
-		{'btn', id='playergrav', text='grav', window=wndGravity},
-		{'btn', id='warp', window=wndWarp},
-		{'btn', id='stats', window=wndStats},
-		{'btn', id='bookmarks', window=wndBookmarks},
+		{'btn', id='kill', onclick=killLocalPlayer, text='Суицид', width=60},
+		{'br'},
+		{'btn', id='skin', window=wndSkin, text='Скин', width=50},
+		{'btn', id='anim', window=wndAnim, text='Аним.', width=60},
+		{'br'},
+		--{'btn', id='weapon', window=wndWeapon},
+		--{'btn', id='clothes', window=wndClothes},
+		--{'btn', id='playergrav', text='grav', window=wndGravity},
+		--{'btn', id='stats', window=wndStats},
+		{'btn', id='bookmarks', window=wndBookmarks, text='Телепорт', width=75},
+		{'btn', id='warp', window=wndWarp, text='Варп', width='45'},
 		{'br'},
 
 		{'chk', id='jetpack', onclick=toggleJetPack},
-		{'chk', id='falloff', text='fall off bike', onclick=toggleFallOffBike},
+		{'br'},
+		{'chk', id='falloff', text='Падение с байка', onclick=toggleFallOffBike},
 		{'br'},
 
-		{'chk', id='disablewarp', text='disable warp', onclick=toggleWarping},
-		{'chk', id='disableknife', text='disable knifing', onclick=toggleKnifing},
-		{'chk', id='antiram', text='anti-ramming (vehicle ghostmode)', onclick=toggleGhostmode},
+		{'chk', id='disablewarp', text='Запретить варп', onclick=toggleWarping},
+		{'br'},
+		--{'chk', id='disableknife', text='disable knifing', onclick=toggleKnifing},
+		{'chk', id='antiram', text='Антитаран', onclick=toggleGhostmode},
+
+		--{'lbl', text='Pos:'},
+		--{'lbl', id='xpos', text='x', width=45},
+		--{'lbl', id='ypos', text='y', width=45},
+		--{'lbl', id='zpos', text='z', width=45},
+		--{'btn', id='setpos', text='map', window=wndSetPos},
+		--{'btn', id='setinterior', text='int', window=wndSetInterior},
 		{'br'},
 
-		{'lbl', text='Pos:'},
-		{'lbl', id='xpos', text='x', width=45},
-		{'lbl', id='ypos', text='y', width=45},
-		{'lbl', id='zpos', text='z', width=45},
-		{'btn', id='setpos', text='map', window=wndSetPos},
-		{'btn', id='setinterior', text='int', window=wndSetInterior},
+		{'lbl', text='Транспорт:'},
+		--{'br'},
+		--{'lbl', text='Current:'},
+		--{'lbl', id='curvehicle'},
+		{'br'},
+		{'btn', id='createvehicle', window=wndCreateVehicle, text='Создать', width=75},
+		{'br'},
+		{'br'},
+		{'btn', id='repair', onclick=repairVehicle, text='Восстановить', width=90},
+		{'btn', id='flip', onclick=flipVehicle, text='Перевернуть', width=85},
+		--{'btn', id='upgrades', window=wndUpgrades},
+		{'btn', id='color', onclick=openColorPicker, text='Цвет', width=55},
+		--{'btn', id='paintjob', window=wndPaintjob},
+		{'br'},
+		{'chk', id='lightson', text='Фары вкл.', onclick=forceLightsOn, width=80},
+		{'chk', id='lightsoff', text='Фары выкл.', onclick=forceLightsOff, width=85},
 		{'br'},
 		{'br'},
 
-		{'lbl', text='Vehicles'},
+		{'lbl', text='Погода и время:'},
 		{'br'},
-		{'lbl', text='Current:'},
-		{'lbl', id='curvehicle'},
-		{'br'},
-		{'btn', id='createvehicle', window=wndCreateVehicle, text='create'},
-		{'btn', id='repair', onclick=repairVehicle},
-		{'btn', id='flip', onclick=flipVehicle},
-		{'btn', id='upgrades', window=wndUpgrades},
-		{'btn', id='color', onclick=openColorPicker},
-		{'btn', id='paintjob', window=wndPaintjob},
-		{'br'},
-		{'chk', id='lightson', text='Lights on', onclick=forceLightsOn},
-		{'chk', id='lightsoff', text='Lights off', onclick=forceLightsOff},
-		{'br'},
-		{'br'},
-
-		{'lbl', text='Environment'},
-		{'br'},
-		{'btn', id='time', window=wndTime},
-		{'chk', id='freezetime', text='freeze', onclick=toggleFreezeTime},
-		{'btn', id='weather', window=wndWeather},
-		{'btn', id='speed', window=wndGameSpeed}
+		{'btn', id='time', window=wndTime, text='Время', width=55},
+		{'chk', id='freezetime', text='Заморозить', onclick=toggleFreezeTime, width=85},
+		{'btn', id='weather', window=wndWeather, text='Погода', width=55}
+		--{'btn', id='speed', window=wndGameSpeed}
 	},
 	oncreate = mainWndShow,
 	onclose = mainWndClose

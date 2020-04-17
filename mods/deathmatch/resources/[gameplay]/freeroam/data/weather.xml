@@ -1,22 +1,22 @@
 <catalog type="weather">
-	<weather id="0" name="Голубое небо" />
-	<weather id="1" name="Голубое небо" />
-	<weather id="2" name="Голубое небо" />
-	<weather id="3" name="Голубое небо" />
-	<weather id="4" name="Голубое небо" />
-	<weather id="5" name="Голубое небо" />
-	<weather id="6" name="Голубое небо" />
-	<weather id="7" name="Голубое небо" />
+	<weather id="0" name="Голубое небо #1" />
+	<weather id="1" name="Голубое небо #2" />
+	<weather id="2" name="Голубое небо #3" />
+	<weather id="3" name="Голубое небо #4" />
+	<weather id="4" name="Голубое небо #5" />
+	<weather id="5" name="Голубое небо #6" />
+	<weather id="6" name="Голубое небо #7" />
+	<weather id="7" name="Голубое небо #7" />
 	<weather id="8" name="Шторм" />
 	<weather id="9" name="Туман" />
 	<weather id="10" name="Чистое небо без облаков" />
 	<weather id="11" name="Тёплая погода" />
-	<weather id="12" name="Мрачная погода" />
-	<weather id="13" name="Мрачная погода" />
-	<weather id="14" name="Мрачная погода" />
-	<weather id="15" name="Мрачная погода" />
+	<weather id="12" name="Мрачная погода #1" />
+	<weather id="13" name="Мрачная погода #2" />
+	<weather id="14" name="Мрачная погода #3" />
+	<weather id="15" name="Мрачная погода #4" />
 	<weather id="16" name="Мрачная погода, дождь" />
-	<weather id="17" name="Жара" />
-	<weather id="18" name="Жара" />
+	<weather id="17" name="Жара #1" />
+	<weather id="18" name="Жара #2" />
 	<weather id="19" name="Песочный шторм" />
 </catalog>
