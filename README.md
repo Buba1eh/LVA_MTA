@@ -26,7 +26,7 @@
 - ***Другое:***
 	- Скины
 	- Перевод панели администратора
-	- Перевод freeroam панели
+	- ~~Перевод freeroam панели~~
 ## Шаблоны:
   - [<span style="color: blue">Шаблон для замены скина</span>](https://bubahelp.ru/downloads/skin_template.zip)
   _(инструкция внутри)_
