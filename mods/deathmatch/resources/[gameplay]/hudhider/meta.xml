@@ -1,0 +1,6 @@
+<meta>
+	<info author='LAV' version='0.1' name='Script allows to hide user hud' />
+	<script src='hide_client.lua' type='client' />
+	<script src='hide_server.lua' type='server' />
+	
+</meta>

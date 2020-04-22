@@ -1,0 +1,5 @@
+<meta>
+	<info author='LAV' version='0.1' name='HP Bar' type='script'/>
+	<script src='hp_line.lua' type='client' />
+	<export function='toggleHpBar' type='client' />
+</meta>

@@ -122,4 +122,7 @@
 	<export function="outputKillMessage" type="client"/>
 	<export function="setKillMessageStyle" type="client"/>
 	<export function="setKillMessageStyle" type="server"/>
+	<export function="toggleKillMessages" type="client"/>
+	<export function="destroyAllLines" type="client"/>
+
 </meta>

@@ -269,3 +269,11 @@ function setWidgetAlpha ( widget, alpha )
 		widget:color(r,g,b,alpha*255)
 	end
 end
+--LAV modifications
+function destroyAllLines()
+	for line, originalTick in pairs(fadingLines) do
+		destroyLine(line)
+		setLineAlpha(line, 1)
+		fadingLines[line] = nil
+	end
+end

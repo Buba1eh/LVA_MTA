@@ -25,6 +25,7 @@
         <object name="resource.acpanel"></object>
         <object name="user.Buba1eh"></object>
         <object name="user.opercontrol"></object>
+        <object name="user.grain"></object>
     </group>
     <group name="Console">
         <acl name="Moderator"></acl>

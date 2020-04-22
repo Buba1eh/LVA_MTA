@@ -5,6 +5,16 @@ function onClientPlayerKillMessage ( killer,weapon,wr,wg,wb,kr,kg,kb,width,resou
 end
 addEventHandler ("onClientPlayerKillMessage",getRootElement(),onClientPlayerKillMessage)
 
+function toggleKillMessages(show)
+	if show then
+		addEventHandler ("onClientPlayerKillMessage",getRootElement(),onClientPlayerKillMessage)
+	else
+		
+		removeEventHandler ("onClientPlayerKillMessage",getRootElement(),onClientPlayerKillMessage)
+		exports.killmessages:destroyAllLines()
+	end
+end
+
 function outputKillMessage ( source, wr,wg,wb,killer,kr,kg,kb,weapon,width,resource )
 	if not iconWidths[weapon] then
 		if type(weapon) ~= "string" then
