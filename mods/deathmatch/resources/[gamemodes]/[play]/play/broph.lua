@@ -75,19 +75,12 @@ local playerVehicles = {}
 local function spawn(player)
 
 	if player and isElement(player) then
-		local x,y,z,r = unpack(spawnpoints[math.random(1,#spawnpoints)])
-		--spawnPlayer(player,x+math.random(-3,3),y+math.random(-3,3),z,r,validSkins[math.random(1,#validSkins)],0,0)
+		local x,y,z,r = unpack(spawnpoints[math.random(1,#spawnpoints)])	
 		setPlayerBlurLevel(player, 0)
 		spawnPlayer(player, x, y, z, r, 0, 0, 0)
 		fadeCamera(player, true)
 		setCameraTarget(player, player)
 	end
-end
-
-local function onJoin()
-
-	spawn(source)
-
 end
 
 local function onWasted()
@@ -162,17 +155,33 @@ function createNewVehicle(vehicledata)
 
 end
 
+function loginHandler(username, password)
+	if username == "hello" and password == "world" then
+		if(client) then
+			fadeCamera(client, false, 1, 0, 0, 0)
+			
+			setTimer(function(client)
+				
+				triggerClientEvent(client, "onSuccessfulLogin", client)
+				outputChatBox("#00FF00Вы успешно авторизовались!", client, 255, 255, 255, true)
+				triggerClientEvent("onPlayerJoinMessage", client)
+				spawn(client)
+			end, 1000, 1, client)
+		end
+	else
+		outputChatBox("#FF0000Неправильный логин или пароль", client, 255, 255, 255, true)
+	end
+end
+
 local function initScript()
 
 	resetMapInfo()
 	setHeatHaze(0)
-	local players = getElementsByType("player")
 
-	for _,player in ipairs(players) do spawn(player) end
-	--for _,vehicledata in ipairs(vehiclesToSpawn) do createNewVehicle(vehicledata) end
-
-	addEventHandler("onPlayerJoin",root,onJoin)
-	addEventHandler("onPlayerWasted",root,onWasted)
+	addEvent("submitLogin", true)
+	
+	addEventHandler("submitLogin", root, loginHandler)
+	addEventHandler("onPlayerWasted", root, onWasted)
 
 end
 

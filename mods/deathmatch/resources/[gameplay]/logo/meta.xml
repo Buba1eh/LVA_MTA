@@ -1,0 +1,6 @@
+<meta>
+	<info author='LAV' version='0.1' name='logo' type='script' />
+	<script src='logo.lua' type='client'/>
+	<file src='images/logo.png' />
+	<export function='toggleLogo' type='client' />
+</meta>

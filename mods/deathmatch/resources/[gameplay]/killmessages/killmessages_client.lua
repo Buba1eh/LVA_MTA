@@ -3,7 +3,6 @@ function onClientPlayerKillMessage ( killer,weapon,wr,wg,wb,kr,kg,kb,width,resou
 	if wasEventCancelled() then return end
 	outputKillMessage ( source, wr,wg,wb,killer,kr,kg,kb,weapon,width,resource )
 end
-addEventHandler ("onClientPlayerKillMessage",getRootElement(),onClientPlayerKillMessage)
 
 function toggleKillMessages(show)
 	if show then

@@ -2219,7 +2219,7 @@ end
 
 addEventHandler('onClientResourceStart', resourceRoot,
 	function()
-		fadeCamera(true)
+		fadeCamera(false)
 		getPlayers()
 		setJetpackMaxHeight(9001)
 		setAircraftMaxHeight(1600)

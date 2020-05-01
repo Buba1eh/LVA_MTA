@@ -3,6 +3,9 @@
 	<info author="BrophY" description="A playtest/freeroam mode" version="1.5" type="gamemode" />
 	<include resource="freeroam" />
 	<script src="broph.lua"/>
+	<script src="client/gui.lua" type="client" />
+	
+	<file src='music/login.mp3'/>
 
 	<settings>
 		<setting name="*playerRespawnTime" value="[4000]" friendlyname="Player respawn time" desc="Player respawn time after dying in milliseconds. Anything below 50 is auto-set to 50" />

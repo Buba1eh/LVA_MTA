@@ -19,18 +19,15 @@ function RGBToHex(red, green, blue, alpha)
 
 end
 
-
-addEventHandler('onClientPlayerJoin', root,
-	function()
-
-		if showColorCodes then
-			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' зашёл в игру', 255, 100, 100, true)
-		else
-			outputChatBox('* ' .. getPlayerName(source) .. ' зашёл в игру', 255, 100, 100)
-		end
-
+addEvent("onPlayerJoinMessage", true)
+addEventHandler("onPlayerJoinMessage", root, function()
+	if showColorCodes then
+		outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' зашёл в игру', 255, 100, 100, true)
+	else
+		outputChatBox('* ' .. getPlayerName(source) .. ' зашёл в игру', 255, 100, 100)
 	end
-)
+end)
+
 
 
 addEventHandler('onClientPlayerChangeNick', root,
@@ -50,9 +47,9 @@ addEventHandler('onClientPlayerQuit', root,
 	function(reason)
 
 		if showColorCodes then
-			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' вышел из игры [' .. reason .. ']', 255, 100, 100, true)
+			outputChatBox(defaultHexCode .. '* ' .. RGBToHex(getPlayerNametagColor(source)) .. getPlayerName(source) .. defaultHexCode .. ' вышел из игры', 255, 100, 100, true)
 		else
-			outputChatBox('* ' .. getPlayerName(source) .. ' вышел из игры [' .. reason .. ']', 255, 100, 100)
+			outputChatBox('* ' .. getPlayerName(source) .. ' вышел из игры', 255, 100, 100)
 		end
 
 	end
